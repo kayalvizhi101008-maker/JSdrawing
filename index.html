@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>JavaScript Drawing Application</h1>
+
+    <div class="toolbar">
+        <label>Select Shape:</label>
+
+        <select id="shape">
+            <option value="line">Line</option>
+            <option value="rectangle">Rectangle</option>
+            <option value="circle">Circle</option>
+        </select>
+
+        <button onclick="clearCanvas()">Clear</button>
+    </div>
+
+    <canvas id="drawingCanvas" width="700" height="400">
+    </canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
